@@ -1,1 +1,1 @@
-Welcome to the arduino_code_club wiki!
+Welcome to the Arduino Code Club wiki!
